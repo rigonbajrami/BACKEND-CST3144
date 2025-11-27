@@ -51,6 +51,11 @@ const checkDbConnection = (req, res, next) => {
   next();
 };
 
+// root route
+app.get('/', (req, res) => {
+  res.json({ message: 'After School Classes API', version: '1.0.0' });
+});
+
 // get /lessons - returns all lessons
 app.get('/lessons', checkDbConnection, async (req, res) => {
   try {
