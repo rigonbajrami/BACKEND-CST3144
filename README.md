@@ -4,6 +4,8 @@ Express.js REST API for the After School Classes application.
 
 ## Features
 
+- GET / - API info
+- GET /health - Health check
 - GET /lessons - Retrieve all lessons
 - GET /search - Search lessons by query
 - POST /orders - Create new order
