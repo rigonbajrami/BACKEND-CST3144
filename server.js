@@ -56,6 +56,11 @@ app.get('/', (req, res) => {
   res.json({ message: 'After School Classes API', version: '1.0.0' });
 });
 
+// health check route
+app.get('/health', (req, res) => {
+  res.json({ status: 'ok', database: db ? 'connected' : 'disconnected' });
+});
+
 // get /lessons - returns all lessons
 app.get('/lessons', checkDbConnection, async (req, res) => {
   try {
