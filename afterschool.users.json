@@ -1,0 +1,11 @@
+[{
+  "_id": {
+    "$oid": "6928d45e103f70569e5cf82b"
+  },
+  "name": "Rigon Bajrami",
+  "email": "rigon040@icloud.com",
+  "password": "Nesa123!",
+  "createdAt": {
+    "$date": "2025-11-27T22:44:46.019Z"
+  }
+}]
